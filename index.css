@@ -1,0 +1,332 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #f9f1e7;
+  color: #4a2c2a;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #8b5e3c;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 2rem;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #f5e9d8;
+}
+
+nav a.active {
+  color: #d1a684;
+  text-decoration: underline;
+}
+
+.hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  background-image: url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1950&q=80");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: auto;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#sobre {
+  padding:  2rem;
+  background-color: #fff;
+  padding-bottom: 1rem;
+}
+
+#sobre .sobre-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+}
+
+#sobre .sobre-image {
+  flex: 1;
+  min-width: 280px;
+}
+
+#sobre .sobre-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+#sobre .sobre-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: #4a2c2a;
+  margin-bottom: 1rem;
+}
+
+#sobre .sobre-text p {
+  font-size: 1.1rem;
+  color: #5a3c3a;
+  margin-bottom: 1rem;
+}
+
+#salas {
+  padding: 4rem 2rem;
+  background-color: #fff;
+}
+
+#salas .salas-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+#salas .salas-container h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: #4a2c2a;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+#salas .salas-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+
+#salas .sala-card {
+  flex: 0 1 280px;
+  background-color: #f9f1e7;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+#salas .sala-card h3 {
+  color: #8b5e3c;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#salas .sala-card p {
+  color: #5a3c3a;
+}
+
+.img1 {
+  width: 200px;
+  margin-top: 0;
+  height: auto;
+}
+
+.img2 {
+  width: 80%;
+  padding: 0;
+}
+
+#salas .salas-cta {
+  flex: 0 1 280px;
+  text-align: center;
+}
+
+#salas .salas-cta a {
+  display: inline-block;
+  background-color: #8b5e3c;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+#reservas {
+  padding: 4rem 2rem;
+  background-color: #f5e9d8;
+  padding-top: 0.5rem;
+}
+
+#reservas .reservas-container {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#reservas .reservas-container h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: #4a2c2a;
+  margin-bottom: 1rem;
+}
+
+#reservas .reservas-container p {
+  font-size: 1.1rem;
+  color: #5a3c3a;
+  margin-bottom: 2rem;
+}
+
+#reservas .reservas-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+#reservas .reservas-container input,
+#reservas .reservas-container select {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+#reservas .reservas-container button {
+  background-color: #8b5e3c;
+  color: white;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+/* Rodapé */
+footer {
+  background: #8b5e3c;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+footer p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.social-icons img {
+  width: 100%;
+  height: 100%;
+  filter: invert(100%); 
+}
+
+.social-icons a:hover {
+  transform: translateY(-4px);
+  opacity: 0.8;
+}
+
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    margin-top: 1rem;
+  }
+
+  nav a {
+    display: block;
+    margin: 0.5rem 0;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  #salas .salas-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #salas .sala-card,
+  #salas .salas-cta {
+    flex: 0 1 100%;
+    max-width: 280px;
+  }
+
+}
+
+
+  .logo-image {
+    width: 350px;
+    height: 350px;
+  }

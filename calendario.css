@@ -1,0 +1,30 @@
+body {
+    font-family: 'Playfair Display', serif;
+    background-color:  #f5e9d8;
+    background-repeat: no-repeat;    
+    background-size: cover;
+}
+
+.container {
+    position: absolute;
+    left: 15%;
+    width: 70%;
+    background-color: rgb(255, 253, 252);
+    border-radius: 10px;
+}
+
+.div-voltar {
+    text-align: right;
+    font-size: medium;
+}
+
+.link-voltar {
+    text-decoration: none;
+    font-size: 30px;
+    color: rgb(130, 64, 23);
+}
+
+.link-voltar:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}

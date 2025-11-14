@@ -1,0 +1,57 @@
+body {
+    background-image: url("caraval.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Playfair Display', serif;
+    color: #fdf6e3;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background-color: rgba(0, 0, 0, 0.7); 
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+h1 {
+    font-size: 2.5em;
+    text-align: center;
+    color: white; 
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+h2 {
+    font-size: 1.8em;
+    color: #ffcc99;
+    margin-top: 30px;
+}
+
+ul, ol {
+    margin-left: 20px;
+    line-height: 1.6;
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.8;
+}
+
+button {
+    background-color: white;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #ffa500;
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capítulo e Cena Café</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="logo-text">Capítulo e Cena Café</div>
+    <nav>
+      <a href="#inicio" class="active">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#salas">Salas</a>
+      <a href="#reservas">Reservas</a>
+      <a href="cardapio.html" target="_blank">Cardápio</a>
+      <a href="calendario.html">Calendário</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <h1>Bem-vindo ao Capítulo e Cena</h1>
+      <p>Onde cada xícara de café conta uma história. Sente-se, relaxe e saboreie momentos únicos.</p>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="sobre-container">
+      <div class="sobre-logo">
+        <img src="logo_cafe.png" alt="Capítulo e Cena Café Logo" class="logo-image">
+      </div>
+      <div class="sobre-text">
+        <h2>Sobre Nós</h2>
+        <p>
+          No Capítulo e Cena Café, acreditamos que cada café tem sua própria história. Criamos um espaço acolhedor e elegante onde você pode relaxar com um bom livro, ter uma conversa sincera ou simplesmente saborear o momento.
+        </p>
+        <p>
+          Fundado com paixão por café e literatura, nosso café é mais do que um lugar para comer — é um ponto de encontro de ideias, sabores e experiências inesquecíveis.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="salas">
+    <div class="salas-container">
+      <h2>Nossa Sala & Reservas</h2>
+      <div class="salas-grid">
+        <div class="sala-card">
+            <img src="cinema.png" alt="" class="img1">
+        </div>
+          
+        <div class="sala-card">
+           <h3>Sala de Hogwarts</h3>
+          <p>Espaço temático e acolhedor, perfeito para alugar para eventos, reuniões de trabalho ou encontros literários.</p>
+        </div>
+
+        <div class="sala-card">
+          <img src="cafe.png" alt="" class="img2">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="reservas">
+    <div class="reservas-container">
+      <h2>Reserve Nossa Sala</h2>
+      <p>Preencha o formulário abaixo para reservar a Sala de Hogwarts para eventos, reuniões ou encontros literários.</p>
+      <form action="#" method="post">
+        <input type="text" name="nome" placeholder="Seu nome" required>
+        <input type="email" name="email" placeholder="Seu e-mail" required>
+        <input type="date" name="data" required>
+        <input type="time" name="hora" required>
+        <input type="hidden" name="sala" value="Hogwarts">
+        <button type="submit">Enviar Reserva</button>
+      </form>
+    </div>
+  </section>
+
+ 
+  <footer>
+    <div class="social-icons">
+   
+      <a href="https://www.instagram.com/capituloecenacafe/" target="_blank" rel="noopener noreferrer">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram">
+      </a>
+
+    
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=capituloecenacafe@gmail.com&su=Contato%20via%20site" target="_blank" rel="noopener noreferrer">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Email">
+      </a>
+    </div>
+    <p>&copy; 2025 Capítulo e Cena Café.</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
